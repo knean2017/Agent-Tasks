@@ -1,0 +1,8 @@
+crewai==1.9.3
+python-dotenv==1.1.1
+litellm>=1.0,<1.80
+openai==1.83.0
+apscheduler==3.10.4
+email-validator==2.1.0
+fastapi-sso==0.10.0
+
